@@ -23,5 +23,5 @@ Top row: four exemplars of snakes. Bottom row: an ant, an elephant, a robot and 
 1. [Spatially-sparse convolutional neural networks](http://arxiv.org/abs/1409.6070)
 2. [Sparse 3D convolutional neural networks](http://arxiv.org/abs/1505.02890)
 3. [ICDAR 2013 Chinese Handwriting Recognition Competition 2013](http://www.nlpr.ia.ac.cn/events/CHRcompetition2013/competition/Home.html) In Task 3, a sparse CNN won with test error of 2.61%. Human performance on the test set was 4.81%.
-4. [Kaggle CIFAR-10 competition)(http://www.kaggle.com/c/cifar-10/leaderboard) (Training a sparse CNN, with affine and color-space distortions produced a Kaggle CIFAR-10 test error of 4.47%.)
+4. [Kaggle CIFAR-10 competition](http://www.kaggle.com/c/cifar-10/leaderboard) (Training a sparse CNN, with affine and color-space distortions produced a Kaggle CIFAR-10 test error of 4.47%.)
 5. [Fractional max-pooling](http://arxiv.org/abs/1412.6071) (Using fraction max-pooling, the error rate for CIFAR-10 is reduced to 3.47%. Human performance on the CIFAR-10 test set is approximately 6%.)
