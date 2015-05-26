@@ -12,3 +12,6 @@ sudo dpkg -i sparsehash_2.0.2-1_amd64.deb
 ### To test the CNN:
 1. Put the [CIFAR-10 .bin data files](http://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz) in the Data/CIFAR10/ folder
 2. Execute "make cifar10 && ./cifar10"
+
+## Possible problems.
+1. If you get the error "libdc1394 error: Failed to initialize libdc1394" from OpenCV, run [sudo ln /dev/null /dev/raw1394](http://stackoverflow.com/questions/12689304/ctypes-error-libdc1394-error-failed-to-initialize-libdc1394)
