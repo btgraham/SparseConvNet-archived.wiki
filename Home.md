@@ -6,17 +6,17 @@ SparseConvNet is a convolutional neural network for processing sparse data on a 
 (i) the square lattice,
 (ii) the triangular lattice,
 (iii) the cubic lattice,
-(iv) the tetrahedral lattice, ...
-![lattice](lattices.png)  
+(iv) the tetrahedral lattice, ...  
+![lattice](https://github.com/btgraham/SparseConvNet/blob/master/figures/lattices.png)  
 ... and of course the hyper-cubic and hyper-tetrahedral 4D lattices as well.
 
 Data is sparse if most sites take the value zero. For example, if a loop of string has a knot in it, and you trace the shape of the string in a 3D lattice, most sites will not form part of the knot (left). Applying a 2x2x2 convolution (middle), and a pooling operation (right), the set of non-zero sites stays fairly small:
-![lattice](figures/trefoil.png)
+![lattice](https://github.com/btgraham/SparseConvNet/blob/master/figures/trefoil.png)
 
 This can be used to analyse 3D models, or space-time paths.
 Here are some examples from a [3D object dataset](http://www.itl.nist.gov/iad/vug/sharp/contest/2014/Generic3D/index.html). The insides are hollow, so the data is fairly sparse. The computational complexity of processing the models is related to the [fractal dimension](http://en.wikipedia.org/wiki/Fractal_dimension) of the underlying objects.
 
-![lattice](figures/shrec.png)
+![lattice](https://github.com/btgraham/SparseConvNet/blob/master/figures/shrec.png)
 Top row: four exemplars of snakes. Bottom row: an ant, an elephant, a robot and a tortoise.
 
 ### References
