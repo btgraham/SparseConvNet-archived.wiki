@@ -1,5 +1,5 @@
 ### Dependencies:
-1. An Nvidia CUDA sm_20 capable graphics card and the [CUDA SDK](https://developer.nvidia.com/cuda-downloads)
+1. An Nvidia CUDA sm_20 capable graphics card and the [CUDA SDK](https://developer.nvidia.com/cuda-downloads). SparseConvNet is tested using CUDA 7.5, but older versions might work too.
 2. The [OpenCV](http://opencv.org/) library
 3. The [Armadillo](http://arma.sourceforge.net/) library
 4. Google's [Sparsehash](https://code.google.com/p/sparsehash/downloads/list) library
