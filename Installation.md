@@ -7,7 +7,7 @@
 
 To install dependencies 2-4 on Ubuntu:
 
-sudo apt-get install libarmadillo-dev libboost-dev libopencv-core-dev libopencv-highgui-dev
+sudo apt-get install libarmadillo-dev libopencv-core-dev libopencv-highgui-dev
 
 wget https://sparsehash.googlecode.com/files/sparsehash_2.0.2-1_amd64.deb
 
