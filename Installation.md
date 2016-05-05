@@ -5,14 +5,9 @@
 4. Google's [Sparsehash](https://code.google.com/p/sparsehash/downloads/list) library
 
 
-To install dependencies 2-4 on Ubuntu:
+To install dependencies 2-4 on Ubuntu 14.04:
 
-sudo apt-get install libarmadillo-dev libopencv-core-dev libopencv-highgui-dev
-
-wget https://sparsehash.googlecode.com/files/sparsehash_2.0.2-1_amd64.deb
-
-sudo dpkg -i sparsehash_2.0.2-1_amd64.deb
-
+sudo apt-get install libarmadillo-dev libopencv-core-dev libopencv-highgui-dev sparsehash
 
 ### To test the CNN:
 1. Put the [CIFAR-10 .bin data files](http://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz) in the Data/CIFAR10/ folder
