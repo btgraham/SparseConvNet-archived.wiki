@@ -7,7 +7,9 @@
 
 To install dependencies 2-4 on Ubuntu 14.04:
 
-sudo apt-get install libarmadillo-dev libopencv-core-dev libopencv-highgui-dev sparsehash
+    sudo apt-get install libarmadillo-dev libopencv-core-dev libopencv-highgui-dev sparsehash
+
+In Ubuntu 16.04, `sparsehash` has been replaced by `libsparsehash-dev`.
 
 ### To test the CNN:
 1. Put the [CIFAR-10 .bin data files](http://www.cs.toronto.edu/~kriz/cifar-10-binary.tar.gz) in the Data/CIFAR10/ folder
